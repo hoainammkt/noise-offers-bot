@@ -1,0 +1,6 @@
+auth.json
+*.pyc
+__pycache__/
+.env
+/tmp/
+*.log
